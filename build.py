@@ -71,7 +71,8 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p class="kicker">User guide</p>
     <h1>Pure Peek</h1>
     <p class="lede">Open any file and see it properly: photos at full quality, PDF, CSV and Excel tables, code, logs, Markdown, Word, web pages, books, comics, zip, 7z, RAR and more. Free, no ads, no internet permission. Opening, viewing and reading every file type never needs Pro; the tools are Pro.</p>
-    <p><strong>New in 1.32:</strong> Pro and Insider say why when Google Play has no product in your country, and where Google Play does not work Pure Peek says purchases are not possible. Fixed a rare crash at start on some Android 16 phones. The Language page shrinks a name to fit instead of breaking it inside a word.</p>
+    <p><strong>New in 1.35:</strong> Chosen options now show a blue border instead of a tick. Menus mark the chosen row with a border instead of a tick. Restore purchase now says what Google Play answered.</p>
+    <p><strong>Since 1.32:</strong> Pro and Insider say why when Google Play has no product in your country, and where Google Play does not work Pure Peek says purchases are not possible. Fixed a rare crash at start on some Android 16 phones. The Language page shrinks a name to fit instead of breaking it inside a word.</p>
     <p><strong>New in 1.28:</strong> Even spacing on every screen: cards, labels and keys sit the same distance apart everywhere.</p>
     <p><strong>Since 1.27:</strong> Screens open faster. Fixed reading of some XML and HTML files.</p>
     <p><strong>Since 1.26:</strong> Copying text from pictures now works again and reads long screenshots and big photos.</p>
@@ -289,7 +290,7 @@ page("runbook.html", "Runbook", "When something in Pure Peek goes wrong: the Ope
     <ol><li>Android settings, Text to speech: check a voice is installed and try Play there.</li></ol>
 
     <h2>Pro is missing on a new phone</h2>
-    <ol><li>Sign in to Google Play with the account that bought it.</li><li>Settings, Pro, See what Pro adds, then Restore purchase.</li></ol>
+    <ol><li>Sign in to Google Play with the account that bought it.</li><li>Settings, Pro, See what Pro adds, then Restore purchase.</li><li>Since 1.35 it says what Google Play answered, so you can tell whether Google Play found no Pro on this account or could not be reached.</li></ol>
 
     <h2>Pro says it needs the Google Play version</h2>
     <p>Pro is sold only in the copy of Pure Peek from Google Play. A copy from anywhere else opens every file, but cannot sell Pro.</p>
