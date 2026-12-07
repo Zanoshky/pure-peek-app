@@ -77,3 +77,24 @@ footer a[aria-current] { color: var(--text); font-weight: 600; }
 footer .lic { flex-basis: 100%; font-size: .88rem; }
 /* Big screens get bigger type, not more empty air. */
 @media (min-width: 2200px) { html { font-size: 140%; } .wrap { width: min(1600px, 100% - 80px); } }
+
+/* Pages ported from the old site: legal text, what's new, whitepaper, Mac. */
+.page .meta, .page .intro { color: var(--zs-soft); }
+.page .plate { background: var(--card); border: 1px solid var(--border); border-radius: var(--zs-r-plate); padding: 16px 20px; margin: 16px 0; }
+.page .plate h2, .page .plate h3, .page .plate h4 { margin-top: 0; }
+.page ul.rows, .page ul.ticks, .page ul.promises, .page ul.pledge { padding-left: 1.2em; }
+.page ul.pledge { display: flex; flex-wrap: wrap; gap: 8px 16px; list-style: none; padding: 0; font-weight: 700; }
+.page .perm { margin: 10px 0; }
+.page .perm b { display: block; }
+.page .timeline { list-style: none; padding: 0; }
+.page .timeline li { border-left: 2px solid var(--border); padding: 0 0 8px 16px; margin-bottom: 12px; }
+.page .timeline h2 { font-size: 1.15rem; margin: 0 0 6px; }
+.page .chip { font: 700 .75rem var(--mono); margin-left: 8px; }
+.page .toc { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 16px 0; }
+.page figure { margin: 16px 0; }
+.page figure img { max-width: 100%; height: auto; border-radius: var(--zs-r-plate); }
+.page figcaption { color: var(--zs-soft); font-size: .9rem; }
+.page .table-wrap { overflow-x: auto; }
+.page table { border-collapse: collapse; width: 100%; }
+.page th, .page td { border-bottom: 1px solid var(--border); padding: 6px 10px; text-align: left; vertical-align: top; }
+.page .keys { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }

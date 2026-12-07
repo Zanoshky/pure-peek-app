@@ -7,13 +7,13 @@ from pathlib import Path
 D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/pure-peek-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.purepeek&amp;referrer=utm_source%3Dpurepeek-guide%26utm_medium%3Dgithub%26utm_campaign%3Dpure-peek-2026-11"
-SITE = "https://purepeek.zanoski.com"
 NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("faq.html", "Questions"), ("report.html", "Report a bug")]
 
 
 def page(name, title, desc, body):
-    feet = [(SITE + "/", "Home", None), ("index.html", "User guide", "index.html"), ("report.html", "Report a bug", "report.html"),
-            (SITE + "/privacy", "Privacy", None), (SITE + "/terms", "Terms", None)]
+    feet = [("index.html", "User guide", "index.html"), ("report.html", "Report a bug", "report.html"), ("changelog.html", "What's new", "changelog.html"),
+            ("whitepaper.html", "Whitepaper", "whitepaper.html"), ("mac.html", "Pure Peek for Mac", "mac.html"),
+            ("privacy.html", "Privacy", "privacy.html"), ("terms.html", "Terms", "terms.html")]
     foot = "".join(f'<a href="{h}"{" aria-current=\"page\"" if p == name else ""}>{t}</a>' for h, p, t in [(h, p, t) for h, t, p in feet])
     nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in NAV)
     for bad in ("—", "–", " - "):
@@ -338,7 +338,7 @@ page("faq.html", "Questions", "Answers to common questions about Pure Peek, and 
     <p>Pure Peek shows anything it cannot read as bytes, with its size and checksum. If you think it should open, report it with the kind of file, and attach a sample if it holds nothing private.</p>
 
     <h2>Does it use the internet?</h2>
-    <p>No. It has no internet permission, so Android itself stops it from going online. Web pages it shows load nothing from outside. See the <a href="{SITE}/privacy">privacy policy</a>.</p>
+    <p>No. It has no internet permission, so Android itself stops it from going online. Web pages it shows load nothing from outside. See the <a href="privacy.html">privacy policy</a>.</p>
 """)
 
 page("report.html", "Report a bug", "How to report a Pure Peek bug or ask for a feature on GitHub.", f"""
@@ -378,3 +378,14 @@ page("report.html", "Report a bug", "How to report a Pure Peek bug or ask for a 
     <h2>Other ways</h2>
     <p>Prefer not to use GitHub? Write to <span class="mail">support@zanoski.com</span> (<a href="mailto:support@zanoski.com">write an email</a>).</p>
 """)
+
+
+def body(n):
+    return (Path(__file__).parent / "src" / f"{n}.body.html").read_text()
+
+
+page("privacy.html", "Privacy policy", "How Pure Peek handles your data: it has no internet permission, so files you open stay on your phone.", body("privacy"))
+page("terms.html", "Terms and conditions", "The terms for using the Pure Peek file viewer app for Android and Mac.", body("terms"))
+page("changelog.html", "What's new", "Every version of Pure Peek for Android, newest first, with what each one added or fixed.", body("changelog"))
+page("whitepaper.html", "How Pure Peek is built and tested", "Why Pure Peek is built with no internet and no storage permission, what it does better than the usual file viewer, and how it was tested.", body("whitepaper"))
+page("mac.html", "Pure Peek for Mac", "Pure Peek for Mac: open any file and see it properly. One price of 2.49 euros, every tool included. No internet.", body("mac"))
