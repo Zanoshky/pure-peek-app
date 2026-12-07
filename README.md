@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.purepeek"><b>Google Play</b></a> ·
-  <a href="https://purepeek.zanoski.com"><b>purepeek.zanoski.com</b></a> ·
   <a href="https://zanoshky.github.io/pure-peek-app/"><b>User guide</b></a> ·
+  <a href="https://zanoshky.github.io/pure-peek-app/privacy.html"><b>Privacy</b></a> ·
   <a href="https://github.com/Zanoshky/pure-peek-app/issues/new/choose"><b>Report a bug</b></a>
 </p>
 
