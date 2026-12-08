@@ -53,7 +53,7 @@ def page(name, title, desc, body):
   <div class="wrap">
     <span>Pure Peek by <a href="https://zanoski.com">Marko Zanoski</a></span>
     <nav aria-label="Footer">{foot}</nav>
-    <span class="lic">Guide text and images are shared under CC BY 4.0. The Pure Peek app itself is proprietary.</span>
+    <span class="lic">Marko Zanoski shares the guide text and images under CC BY 4.0. The Pure Peek app is proprietary.</span>
   </div>
 </footer>
 </body>
@@ -80,8 +80,10 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p><strong>New in 1.24:</strong> Copy text from pictures: long press a line in a photo. Markdown looks like GitHub, with coloured code, alerts, tables, task boxes and footnotes. Pure Peek draws Mermaid diagrams in Markdown files.</p>
     <p><strong>Since 1.23:</strong> Settings is tidier. About and widgets have their own pages. Privacy, Help and About are at the end.</p>
     <p><strong>Since 1.22:</strong> Settings, Language: pick the language of the app, or follow the phone.</p>
-    <p><strong>Since 1.20:</strong> Pure Peek opens OpenDocument files (text, spreadsheets and presentations), PowerPoint files and Rich Text (RTF) files. It shows a card for each slide. Password and signing screens stay out of screenshots. Big files use less memory. A Pro payment that is pending unlocks Pro when it clears. Back and the page title share one row. Text size and speed no longer open popups.</p>
-    <p><strong>Since 1.12:</strong> Pure Peek has 12 more languages. Text in Greek, Cyrillic and Vietnamese uses the fonts of the app. Updates arrive inside the app. Settings and Recent keep your place. Big files are lighter. Insider is an optional monthly way to support the app. Since 1.5.16: EPUB and FB2 books, CBZ, CBR and CB7 comics, Word files with their formatting, and 7z, RAR and locked zips are free to open. The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
+    <p><strong>Since 1.20:</strong> Pure Peek opens OpenDocument files (text, spreadsheets and presentations), PowerPoint files and Rich Text (RTF) files. It shows a card for each slide. Password and signing screens stay out of screenshots. Big files use less memory.</p>
+    <p>A Pro payment that is pending unlocks Pro when it clears. Back and the page title share one row. Text size and speed no longer open popups.</p>
+    <p><strong>Since 1.12:</strong> Pure Peek has 12 more languages. Text in Greek, Cyrillic and Vietnamese uses the fonts of the app. Updates arrive inside the app. Settings and Recent keep your place. Big files are lighter.</p>
+    <p>Insider is an optional monthly way to support the app. Since 1.5.16: EPUB and FB2 books, CBZ, CBR and CB7 comics, Word files with their formatting, and 7z, RAR and locked zips are free to open. The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
     <div class="shots">
       <figure><img src="img/photo.webp" srcset="img/photo-270.webp 270w, img/photo.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="A photo of Lake Bled open in Pure Peek." width="540" height="1200" fetchpriority="high"><figcaption>A photo</figcaption></figure>
       <figure><img src="img/table.webp" srcset="img/table-270.webp 270w, img/table.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="A CSV of expenses as a table with the header row and row numbers pinned." width="540" height="1200" loading="lazy"><figcaption>A CSV as a table</figcaption></figure>
@@ -115,9 +117,11 @@ page("guide.html", "Guide", "How to use Pure Peek: opening files, photos, PDF, t
     <p>About this file shows the size in bytes, the kind and all that the file says about itself. It can also show a SHA-256 checksum. Ask for it.</p>
 
     <h2>Photos</h2>
-    <p>Photos open at full resolution. Pure Peek draws them in tiles, so a big photo stays sharp when you zoom in. Pinch to zoom. Double tap for actual pixels. Double tap again to fit. The formats include JPEG, PNG, WebP, HEIC, AVIF, GIF, DNG, BMP and more. Ultra HDR photos and wide colour photos show in full on screens that can show them.</p>
+    <p>Photos open at full resolution. Pure Peek draws them in tiles, so a big photo stays sharp when you zoom in. Pinch to zoom. Double tap for actual pixels.</p>
+    <p>Double tap again to fit. The formats include JPEG, PNG, WebP, HEIC, AVIF, GIF, DNG, BMP and more. Ultra HDR photos and wide colour photos show in full on screens that can show them.</p>
     <p>About this file lists pixels, megapixels, colour space, camera, lens, exposure, ISO and the time of the shot. More has Turn a quarter and Use as wallpaper or contact photo. With Pro, Share a privacy copy sends a copy without the place and camera details. The original stays as it was.</p>
-    <p><strong>Copy text from pictures (new in 1.24).</strong> Long press a line of text in a photo to select it. Boxes light up over the picture. Then pick Copy, Select all or Done. You can also choose Copy text in picture in More. It is free for everyone. It works on the phone with no internet. The Pro tool that reads the text in photos and scans does not change.</p>
+    <p><strong>Copy text from pictures (new in 1.24).</strong> Long press a line of text in a photo to select it. Boxes light up over the picture. Then pick Copy, Select all or Done. You can also choose Copy text in picture in More.</p>
+    <p>It is free for everyone. It works on the phone with no internet. The Pro tool that reads the text in photos and scans does not change.</p>
 
     <h2>PDF</h2>
     <p>Pages render again at every zoom, so small print stays crisp. More has Go to page, First page, Last page, Copy the text of this page and Print. On dark looks, it also has Night pages, which shows PDFs as light text on dark. A PDF opens on the page where you left it. A locked PDF asks for its password. On a tablet or a wide screen, a page strip is beside the document.</p>
@@ -138,7 +142,7 @@ page("guide.html", "Guide", "How to use Pure Peek: opening files, photos, PDF, t
       <li>Word, Excel and PowerPoint (and the LibreOffice formats): author, last saved by, company, manager and dates go. Authors of comments and changes lose their names. The tenant label that Office files can carry goes also. Pure Peek cleans pictures inside like photos.</li>
       <li>Books: an EPUB loses the author, with the sort form of the name of the author. The tool also tells you about notes that book programs such as calibre leave in the file.</li>
       <li>Songs and videos: MP3 and FLAC lose their tags and cover art. A FLAC also loses an old ID3v1 or APE tag at its end. MP4, MOV, M4A and 3GP lose their place, tags and dates.</li>
-      <li>Zip: Pure Peek cleans every photo, PDF, Office file, song and video inside the same way. It also cleans a zip inside it. Their names lose their dates. Every file in the copy gets the same date. The zip loses its comment. Other files go across unchanged. If a file cannot be cleaned, Pure Peek leaves it out and names it.</li>
+      <li>Zip: Pure Peek cleans every photo, PDF, Office file, song and video inside the same way. It also cleans a zip inside it. Their names lose their dates. Every file in the copy gets the same date, and the zip loses its comment. Other files go across unchanged. If Pure Peek cannot clean a file, it leaves the file out and names it.</li>
       <li>The name: dates and times come out of it. A camera name becomes photo, video or audio.</li>
     </ul>
     <p>Pro is optional. You never need it to open or view a file of any type. It is one optional purchase through Google Play. It unlocks every Pro extra that comes later.</p>
@@ -146,11 +150,14 @@ page("guide.html", "Guide", "How to use Pure Peek: opening files, photos, PDF, t
     <p>Pro is sold only in the copy from Google Play. A copy from anywhere else opens every file just the same. Pure Peek still has no internet permission. The phone makes the copy.</p>
 
     <h2>Tables</h2>
-    <p>CSV, TSV and Excel files open as tables. The header row and the row numbers stay pinned while you scroll. Tap a column name for Copy the column. With Pro, you also get Sort smallest to largest, Sort largest to smallest and Column stats (sum, average, smallest, largest, most common values). An Excel file with several sheets shows a tab for each sheet. More has Copy as CSV for the whole table. It also has a switch for files where the first row is data, not names. Settings sets the default.</p>
+    <p>CSV, TSV and Excel files open as tables. The header row and the row numbers stay pinned while you scroll. Tap a column name for Copy the column. With Pro, you also get Sort smallest to largest, Sort largest to smallest and Column stats (sum, average, smallest, largest, most common values).</p>
+    <p>An Excel file with several sheets shows a tab for each sheet. More has Copy as CSV for the whole table. It also has a switch for files where the first row is data, not names. Settings sets the default.</p>
 
     <h2>Text, code and documents</h2>
-    <p>Text, logs and code open with line numbers and wrap. You can turn off both in Settings. JSON has the tabs As saved and Tidy. Markdown has the tabs Formatted and Source (new in 1.24: Markdown looks like GitHub, see below). Word documents open with their formatting: headings, lists, tables, pictures and footnotes, flowing like a book. Bigger text and Smaller text are in More. Big files open fast. Pure Peek draws only the lines on screen, and a search of a 52 MB log takes a moment.</p>
-    <p><strong>Markdown looks like GitHub (new in 1.24).</strong> Code has colour and a language label. Alerts (NOTE, TIP, IMPORTANT, WARNING and CAUTION) stand out. Tables have aligned columns and striped rows. Task boxes, footnotes, front matter, details blocks and kbd keys all show. Mermaid diagrams in a Markdown file (flowcharts, sequence diagrams, pie charts and more) are drawn as pictures on the phone. Nothing loads from outside. Mermaid is MIT licensed.</p>
+    <p>Text, logs and code open with line numbers and wrap. You can turn off both in Settings. JSON has the tabs As saved and Tidy. Markdown has the tabs Formatted and Source (new in 1.24: Markdown looks like GitHub, see below).</p>
+    <p>Word documents open with their formatting: headings, lists, tables, pictures and footnotes, flowing like a book. Bigger text and Smaller text are in More. Big files open fast. Pure Peek draws only the lines on screen, and a search of a 52 MB log takes a moment.</p>
+    <p><strong>Markdown looks like GitHub (new in 1.24).</strong> Code has colour and a language label. Alerts (NOTE, TIP, IMPORTANT, WARNING and CAUTION) stand out. Tables have aligned columns and striped rows. Task boxes, footnotes, front matter, details blocks and kbd keys all show.</p>
+    <p>Mermaid diagrams in a Markdown file (flowcharts, sequence diagrams, pie charts and more) are drawn as pictures on the phone. Nothing loads from outside. Mermaid is MIT licensed.</p>
     <p>PowerPoint, OpenDocument and Rich Text (RTF) files open as readable pages. A presentation shows a card for each slide. It has Previous slide and Next slide, the slide number, and a key to copy the text of a slide. A file with the wrong name, like a picture saved as .bin, opens as what it really is, with a note. Pure Peek opens anything that it cannot show as bytes.</p>
 
     <h2>Find</h2>
@@ -161,13 +168,14 @@ page("guide.html", "Guide", "How to use Pure Peek: opening files, photos, PDF, t
 
     <h2>Archives, audio, video and fonts</h2>
     <dl>
-      <dt>Zip, tar, 7z and RAR</dt><dd>Walk the folders inside a zip, tar, tar.gz, tgz, 7z or RAR, or a zip locked with a password. Tap any file to open it. Pure Peek does not unpack the rest. You can open any file inside for free, also a locked one. A single .gz file, like a packed log, opens as the file inside. A tar has no table of contents, so a big tar.gz takes a moment to list. Pure Peek copies a big archive from shared storage inside Pure Peek before it opens. This takes a moment.</dd>
+      <dt>Zip, tar, 7z and RAR</dt><dd>Walk the folders inside a zip, tar, tar.gz, tgz, 7z or RAR, or a zip locked with a password. Tap any file to open it, and Pure Peek does not unpack the rest. You can open any file inside for free, also a locked one. A single .gz file, like a packed log, opens as the file inside. A tar has no table of contents, so a big tar.gz takes a moment to list. Pure Peek copies a big archive from shared storage inside Pure Peek before it opens, and this takes a moment.</dd>
       <dt>Audio and video</dt><dd>Play and pause, a seek bar, Back 10 seconds and On 10 seconds, speed, and Repeat. Audio shows its cover art and tags.</dd>
       <dt>Fonts</dt><dd>A sample at every size and a box to try your own words.</dd>
     </dl>
 
     <h2 id="books">Books and comics</h2>
-    <p>EPUB and FB2 books open as a flowing page, one chapter at a time. To turn the page, swipe or tap either side, or scroll. Contents lists the chapters. Previous chapter and Next chapter go through them. Pure Peek keeps your text size, night pages and your place in each book. Links inside the book work. A link to the web asks first. Books with DRM, MOBI and AZW3 do not open.</p>
+    <p>EPUB and FB2 books open as a flowing page, one chapter at a time. To turn the page, swipe or tap either side, or scroll. Contents lists the chapters. Previous chapter and Next chapter go through them.</p>
+    <p>Pure Peek keeps your text size, night pages and your place in each book. Links inside the book work. A link to the web asks first. Books with DRM, MOBI and AZW3 do not open.</p>
     <p>CBZ, CBR and CB7 comics show their pictures as pages, in name order. Swipe them like photos. After the last page, the swipe goes on to the next file in the folder. You can read books and comics for free. Read aloud is Pro.</p>
 
     <h2 id="pro">What Pro adds</h2>
@@ -192,7 +200,8 @@ page("guide.html", "Guide", "How to use Pure Peek: opening files, photos, PDF, t
     <p>You pay one time and you keep Pro for good. There is no account. A control that needs Pro has (Pro) after its name and opens the Pro sheet.</p>
 
     <h2>Settings</h2>
-    <p>Settings is the last item of the bottom bar, after Home and Recent. Each row opens a small page. Back returns to Settings, at the place where you left it. Widget and About open pages of their own. Privacy, Help and About are at the end. Language lists every language that Pure Peek has. Tap one to use it in the app. Tap Follow the phone to use the language of the phone again.</p>
+    <p>Settings is the last item of the bottom bar, after Home and Recent. Each row opens a small page. Back returns to Settings, at the place where you left it. Widget and About open pages of their own.</p>
+    <p>Privacy, Help and About are at the end. Language lists every language that Pure Peek has. Tap one to use it in the app. Tap Follow the phone to use the language of the phone again.</p>
     <dl>
       <dt>Look</dt><dd>Follow the phone, Default Light, Default Dark or Black. Follow the phone uses Default Light by day and Default Dark at night.</dd>
       <dt>Text and tables</dt><dd>Text size, wrap long lines, line numbers, and whether the first row of a table holds the column names.</dd>
@@ -203,7 +212,7 @@ page("guide.html", "Guide", "How to use Pure Peek: opening files, photos, PDF, t
       <dt>Privacy</dt><dd>The promises, every permission that Pure Peek has and why, what happens to your files, and the privacy policy. The permissions are Google Play billing for Pro. The foreground service and media playback let Read aloud (Pro) keep reading with the screen off.</dd>
       <dt>Pro</dt><dd>See what Pro adds, buy it once, or Restore purchase.</dd>
       <dt>Help and feedback</dt><dd>How to open files, this guide, the report page, the privacy policy and the credits.</dd>
-      <dt>Support the developer</dt><dd>If Pure Peek helps you, you can support it. Insider is an optional subscription, 0.99 a month through Google Play. It pays for bug fixes and new file formats. Insiders get new features first. We read their requests first. They also get an Insider mark in About. After you subscribe, the row says thank you and opens Google Play. There you can cancel at any time.</dd>
+      <dt>Support the developer</dt><dd>If Pure Peek helps you, you can support it. Insider is an optional subscription, 0.99 a month through Google Play. It pays for bug fixes and new file formats. Insiders get new features first, and we read their requests first. They also get an Insider mark in About. After you subscribe, the row says thank you and opens Google Play, where you can cancel at any time.</dd>
       <dt>More apps</dt><dd>The other apps from Zanoshky.</dd>
       <dt>About</dt><dd>The last row. It opens a page with the version of Pure Peek that you have. An Insider also sees the Insider mark with its month.</dd>
     </dl>
@@ -331,9 +340,10 @@ page("faq.html", "Questions", "Answers to common questions about Pure Peek, and 
     <p>You can open and view every file type for free. This never needs Pro. The tools are Pro: signing PDFs and photos, sorting a table and its column stats, black out, privacy copies and the rest under <a href="guide.html#pro">What Pro adds</a>.</p>
 
     <h2>What is Insider?</h2>
-    <p>Insider is an optional subscription, 0.99 USD or EUR a month, for those who want to help more. It pays for bug fixes and new file formats. Insiders get new features before everyone else. Each feature opens to every user on a set date. We read their bug reports and ideas first. They also get an Insider mark in About with their date. Nothing free or in Pro ever moves behind it. Find it in Settings, under Support the developer. You can cancel at any time in Google Play.</p>
+    <p>Insider is an optional subscription, 0.99 USD or EUR a month, for those who want to help more. It pays for bug fixes and new file formats. Insiders get new features before everyone else. Each feature opens to every user on a set date. We read their bug reports and ideas first.</p>
+    <p>They also get an Insider mark in About with their date. Nothing free or in Pro ever moves behind it. Find it in Settings, under Support the developer. You can cancel at any time in Google Play.</p>
 
-    <h2>Why do I not see where a photo was taken?</h2>
+    <h2>Why does a photo show no place?</h2>
     <p>Android hides the place in a shared photo from apps that do not ask for the media location permission. Pure Peek does not ask for it. About this file says when a photo has a place that Android hid. Share a privacy copy (Pro) still takes the place out of the copy that you send.</p>
 
     <h2>How big a file can it open?</h2>
