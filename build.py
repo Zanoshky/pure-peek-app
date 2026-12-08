@@ -71,7 +71,8 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p class="kicker">User guide</p>
     <h1>Pure Peek</h1>
     <p class="lede">Open any file and see it properly: photos at full quality, PDF, CSV and Excel tables, code, logs, Markdown, Word, web pages, books, comics, zip, 7z, RAR and more. Free, no ads, no internet permission. You never need Pro to open, view or read a file of any type. The tools are Pro.</p>
-    <p><strong>New in 1.35:</strong> A chosen option has a blue border, not a tick. Menus mark the chosen row with a border, not a tick. Restore purchase now says what Google Play answered.</p>
+    <p><strong>New in 1.39:</strong> Markdown tables now show as real tables, with grid lines, a header row and cells that wrap. A system restart no longer counts as an app crash, so your setup stays as it is. Settings choices open in a tidy drawer, so pages are shorter. Results show right on the page, with no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once, and About shows when your plan began.</p>
+    <p><strong>Since 1.35:</strong> A chosen option has a blue border, not a tick. Menus mark the chosen row with a border, not a tick. Restore purchase now says what Google Play answered.</p>
     <p><strong>Since 1.32:</strong> If Google Play has no product in your country, Pro and Insider say why. If Google Play does not work in your country, Pure Peek says that purchases are not possible. We fixed a rare crash at start on some Android 16 phones. The Language page makes a name smaller to fit. It does not break the name inside a word.</p>
     <p><strong>New in 1.28:</strong> Every screen has even spacing. Cards, labels and keys sit the same distance apart everywhere.</p>
     <p><strong>Since 1.27:</strong> Screens open faster. We fixed the reading of some XML and HTML files.</p>
@@ -156,7 +157,7 @@ page("guide.html", "Guide", "How to use Pure Peek: opening files, photos, PDF, t
     <h2>Text, code and documents</h2>
     <p>Text, logs and code open with line numbers and wrap. You can turn off both in Settings. JSON has the tabs As saved and Tidy. Markdown has the tabs Formatted and Source (new in 1.24: Markdown looks like GitHub, see below).</p>
     <p>Word documents open with their formatting: headings, lists, tables, pictures and footnotes, flowing like a book. Bigger text and Smaller text are in More. Big files open fast. Pure Peek draws only the lines on screen, and a search of a 52 MB log takes a moment.</p>
-    <p><strong>Markdown looks like GitHub (new in 1.24).</strong> Code has colour and a language label. Alerts (NOTE, TIP, IMPORTANT, WARNING and CAUTION) stand out. Tables have aligned columns and striped rows. Task boxes, footnotes, front matter, details blocks and kbd keys all show.</p>
+    <p><strong>Markdown looks like GitHub (new in 1.24).</strong> Code has colour and a language label. Alerts (NOTE, TIP, IMPORTANT, WARNING and CAUTION) stand out. Tables are drawn as real tables (new in 1.39), with grid lines, a header row and cells that wrap. Task boxes, footnotes, front matter, details blocks and kbd keys all show.</p>
     <p>Mermaid diagrams in a Markdown file (flowcharts, sequence diagrams, pie charts and more) are drawn as pictures on the phone. Nothing loads from outside. Mermaid is MIT licensed.</p>
     <p>PowerPoint, OpenDocument and Rich Text (RTF) files open as readable pages. A presentation shows a card for each slide. It has Previous slide and Next slide, the slide number, and a key to copy the text of a slide. A file with the wrong name, like a picture saved as .bin, opens as what it really is, with a note. Pure Peek opens anything that it cannot show as bytes.</p>
 
