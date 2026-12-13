@@ -71,7 +71,8 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p class="kicker">User guide</p>
     <h1>Pure Peek</h1>
     <p class="lede">Open any file and see it properly. Photos show at full quality. PDF files, CSV tables and Excel tables open too. Code, logs, Markdown, Word, web pages, books, comics, zip, 7z, RAR and more also open. Pure Peek is free. It has no ads. It has no internet permission. You never need Pro to open, view or read a file of any type. The tools are Pro.</p>
-    <p><strong>New in 1.39:</strong> Markdown tables show as real tables. They have grid lines, a header row and cells that wrap. A system restart does not count as an app crash. Your setup stays as it is. Settings choices open in a tidy drawer. Pages are shorter. Results show on the page. No pop up messages appear. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began.</p>
+    <p><strong>New in 1.40:</strong> Insider Lifetime. It is one payment of 49.99 and it is not a subscription. It unlocks Insider and Pro for good.</p>
+    <p><strong>Since 1.39:</strong> Markdown tables show as real tables. They have grid lines, a header row and cells that wrap. A system restart does not count as an app crash. Your setup stays as it is. Settings choices open in a tidy drawer. Pages are shorter. Results show on the page. No pop up messages appear. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began.</p>
     <p><strong>Since 1.35:</strong> A chosen option has a blue border, not a tick. Menus mark the chosen row with a border. They do not use a tick. Restore purchase now says what Google Play answered.</p>
     <p><strong>Since 1.32:</strong> If Google Play has no product in your country, Pro and Insider say why. If Google Play does not work in your country, Pure Peek says that purchases are not possible. We fixed a rare crash at start on some Android 16 phones. The Language page makes a name smaller to fit. It does not break a name inside a word.</p>
     <p><strong>New in 1.28:</strong> Every screen has even spacing. Cards, labels and keys are the same distance apart on every screen.</p>
@@ -213,7 +214,7 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
       <dt>Privacy</dt><dd>This page shows the promises. It lists every permission that Pure Peek has and why. It shows what happens to your files. It also has the privacy policy. The permissions are Google Play billing for Pro. The foreground service and media playback let Read aloud (Pro) keep reading with the screen off.</dd>
       <dt>Pro</dt><dd>See what Pro adds. Buy it once. Or tap Restore purchase.</dd>
       <dt>Help and feedback</dt><dd>This row has how to open files, this guide, the report page, the privacy policy and the credits.</dd>
-      <dt>Support the developer</dt><dd>If Pure Peek helps you, you can support it. Insider is an optional subscription. The price is 0.99 a month through Google Play. The money pays for bug fixes and new file formats. Insiders get new features first. We read their requests first. Insiders also get an Insider mark in About. After you subscribe, the row says thank you. It opens Google Play. You can cancel there at any time.</dd>
+      <dt>Support the developer</dt><dd>If Pure Peek helps you, you can support it. Insider is an optional subscription. The price is 0.99 a month through Google Play. Or buy Insider Lifetime: one payment of 49.99, with no subscription. It unlocks Insider and Pro for good. The money pays for bug fixes and new file formats. Insiders get new features first. We read their requests first. Insiders also get an Insider mark in About. After you subscribe, the row says thank you. It opens Google Play. You can cancel there at any time.</dd>
       <dt>More apps</dt><dd>This row lists the other apps from Zanoshky.</dd>
       <dt>About</dt><dd>About is the last row. It opens a page with the version of Pure Peek that you have. An Insider also sees the Insider mark with its month.</dd>
     </dl>
@@ -270,6 +271,7 @@ page("cookbook.html", "Cookbook", "Short Pure Peek recipes. Open PDFs by default
 
     <h2>Support Pure Peek monthly</h2>
     <ol><li>Go to Settings. Then tap Support the developer.</li><li>Tap Insider. Google Play shows the price and how to cancel.</li></ol>
+    <p>You can pay once instead. Tap Insider Lifetime. It costs 49.99 one time. It is not a subscription. It unlocks Insider and Pro for good.</p>
     <p>This is optional. Insiders get new features first. We read their requests first. To manage or cancel the plan, tap the row again.</p>
 """)
 page("runbook.html", "Runbook", "Use this page when Pure Peek goes wrong. It covers Open with, files that open as bytes, big archives, books, Pro and the subscription.", """
@@ -342,6 +344,7 @@ page("faq.html", "Questions", "Answers to common questions about Pure Peek, and 
     <h2>What is Insider?</h2>
     <p>Insider is an optional subscription. It costs 0.99 USD or EUR a month. It is for users who want to help more. The money pays for bug fixes and new file formats. Insiders get new features before every other user. Each feature opens to every user on a set date. We read their bug reports and ideas first.</p>
     <p>Insiders also get an Insider mark in About. The mark shows their date. No free feature and no Pro feature moves behind Insider. Find Insider in Settings, under Support the developer. You can cancel at any time in Google Play.</p>
+    <p>Insider Lifetime is a one time purchase of 49.99. It is not a subscription and it does not renew. It unlocks Insider and Pro for good.</p>
 
     <h2>Why does a photo show no place?</h2>
     <p>Android hides the place in a shared photo. It hides it from apps that do not ask for the media location permission. Pure Peek does not ask for it. The About this file screen shows when a photo has a place that Android hid. A privacy copy (Pro) also removes the place from the copy that you send.</p>
