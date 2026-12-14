@@ -71,6 +71,7 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p class="kicker">User guide</p>
     <h1>Pure Peek</h1>
     <p class="lede">Open any file and see it properly. Photos show at full quality. PDF files, CSV tables and Excel tables open too. Code, logs, Markdown, Word, web pages, books, comics, zip, 7z, RAR and more also open. Pure Peek is free. It has no ads. It has no internet permission. You never need Pro to open, view or read a file of any type. The tools are Pro.</p>
+    <p><strong>New in 1.41:</strong> Settings has one More apps row. It says Other apps by Zanoshky and opens the list of our apps on its own page. Hints, next step marks and live dots pulse about three times, then rest. Moving looks run at 30 frames a second, and spinners stop when the app is hidden. This saves battery.</p>
     <p><strong>New in 1.40:</strong> Insider Lifetime. It is one payment of 49.99 and it is not a subscription. It unlocks Insider and Pro for good.</p>
     <p><strong>Since 1.39:</strong> Markdown tables show as real tables. They have grid lines, a header row and cells that wrap. A system restart does not count as an app crash. Your setup stays as it is. Settings choices open in a tidy drawer. Pages are shorter. Results show on the page. No pop up messages appear. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began.</p>
     <p><strong>Since 1.35:</strong> A chosen option has a blue border, not a tick. Menus mark the chosen row with a border. They do not use a tick. Restore purchase now says what Google Play answered.</p>
@@ -215,7 +216,7 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
       <dt>Pro</dt><dd>See what Pro adds. Buy it once. Or tap Restore purchase.</dd>
       <dt>Help and feedback</dt><dd>This row has how to open files, this guide, the report page, the privacy policy and the credits.</dd>
       <dt>Support the developer</dt><dd>If Pure Peek helps you, you can support it. Insider is an optional subscription. The price is 0.99 a month through Google Play. Or buy Insider Lifetime: one payment of 49.99, with no subscription. It unlocks Insider and Pro for good. The money pays for bug fixes and new file formats. Insiders get new features first. We read their requests first. Insiders also get an Insider mark in About. After you subscribe, the row says thank you. It opens Google Play. You can cancel there at any time.</dd>
-      <dt>More apps</dt><dd>This row lists the other apps from Zanoshky.</dd>
+      <dt>More apps</dt><dd>This is one row. Its second line says Other apps by Zanoshky. It opens a page of its own with the list of the other apps.</dd>
       <dt>About</dt><dd>About is the last row. It opens a page with the version of Pure Peek that you have. An Insider also sees the Insider mark with its month.</dd>
     </dl>
 
