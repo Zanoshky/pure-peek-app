@@ -71,6 +71,8 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p class="kicker">User guide</p>
     <h1>Pure Peek</h1>
     <p class="lede">Open any file and see it properly. Photos show at full quality. PDF files, CSV tables and Excel tables open too. Code, logs, Markdown, Word, web pages, books, comics, zip, 7z, RAR and more also open. Pure Peek is free. It has no ads. It has no internet permission. You never need Pro to open, view or read a file of any type. The tools are Pro.</p>
+    <p><strong>New in 1.44:</strong> Pure Peek opens JPEG XL, QOI, animated PNG and camera raw photos. A camera raw file shows the preview picture that the camera saved in it. Photos have a slideshow, a zoom that stays, sharp pixels and motion photos. They also show QR codes, photo spheres and all hidden details. Video has speed, gestures and subtitles. Sound files play with the screen off. Pro adds a photo editor, collages and shrink to a file size.</p>
+    <p><strong>New in 1.43:</strong> Every warning and choice opens in a drawer at the bottom of the screen. Version 1.45 has fixes and no new feature.</p>
     <p><strong>New in 1.42:</strong> Nothing shows through the buttons at the bottom of the screen. Icons stay readable in dark mode on every phone.</p>
     <p><strong>New in 1.41:</strong> Settings has one More apps row. It says Other apps by Zanoshky and opens the list of our apps on its own page.</p>
     <p><strong>New in 1.40:</strong> Insider Lifetime. It is one payment of 49.99 and it is not a subscription. It unlocks Insider and Pro for good.</p>
@@ -121,8 +123,17 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
 
     <h2>Photos</h2>
     <p>Photos open at full resolution. Pure Peek draws them in tiles. A big photo stays sharp when you zoom in. Pinch to zoom. Double tap for actual pixels.</p>
-    <p>Double tap again to fit. These formats include JPEG, PNG, WebP, HEIC, AVIF, GIF, DNG, BMP and more. Ultra HDR photos and wide colour photos show in full. This needs a screen that can show them.</p>
+    <p>Double tap again to fit. These formats include JPEG, PNG, animated PNG, WebP, HEIC, AVIF, GIF, JPEG XL, QOI, BMP and more. Camera raw files (ARW, CR2, CR3, NEF, NRW, ORF, RW2, RAF, PEF, SRW and DNG) show the preview picture that the camera saved in the file. They do not show the raw sensor data. Ultra HDR photos and wide colour photos show in full. This needs a screen that can show them.</p>
     <p>About this file lists the pixels, megapixels, colour space, camera, lens, exposure, ISO and time of the shot. More has Turn a quarter and Use as wallpaper or contact photo. With Pro, Share a privacy copy sends a copy without the place and camera details. The original does not change.</p>
+    <p><strong>Photo extras (new in 1.44).</strong> Small keys can show on a photo, when the photo has what they need:</p>
+    <ul>
+      <li><strong>Look around</strong>: a photo sphere. Drag to look around. Pinch to zoom. Tilt can turn on and off.</li>
+      <li><strong>Motion</strong>: the short video inside a motion photo. Sound can be on or off. A key stops it.</li>
+      <li><strong>Panorama</strong>: a wide photo. The key fits it to the screen or fills the height.</li>
+      <li><strong>QR code</strong>: Pure Peek finds QR codes in the photo. A link shows as text. Pure Peek never goes online. Open in browser is your choice.</li>
+    </ul>
+    <p>About this file has two more parts. Hidden data lists what a privacy copy of the photo would take out, such as the place, camera, dates, owner and serial numbers. It lists JPEG, PNG and WebP photos only. All details shows every tag that the photo carries, as written in the file.</p>
+    <p>With more than one file open, More has Slideshow. You pick the seconds on each photo, whether it starts again at the end, and whether the screen stays on. A tap or Back stops it. In Settings, Photos, you can turn on: Keep zoom and place when stepping, Always show sharp pixels, Volume keys step through photos, and A tap keeps the slideshow going. All four are off until you turn them on. Pro saves the clip of a motion photo as MP4, or saves the still only.</p>
     <p><strong>Copy text from pictures (new in 1.24).</strong> Long press a line of text in a photo to select it. Boxes light up over the picture. Then pick Copy, Select all or Done. You can also choose Copy text in picture in More.</p>
     <p>Copy text from pictures is free for everyone. It works on the phone without internet. The Pro tool that reads the text in photos and scans does not change.</p>
 
@@ -173,7 +184,7 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
     <h2>Archives, audio, video and fonts</h2>
     <dl>
       <dt>Zip, tar, 7z and RAR</dt><dd>Pure Peek lists the folders inside a zip, tar, tar.gz, tgz, 7z or RAR file. It also lists a zip that has a password. Tap a file to open it. Pure Peek does not unpack the other files. You can open any file inside for free. This includes a locked file. A single .gz file, like a packed log, opens as the file inside. A tar file has no table of contents. A big tar.gz takes a moment to list. Before it opens, Pure Peek copies a big archive from shared storage into Pure Peek. This takes a moment.</dd>
-      <dt>Audio and video</dt><dd>The controls are Play and pause, a seek bar, Back 10 seconds, On 10 seconds, speed and Repeat. Audio shows its cover art and tags.</dd>
+      <dt>Audio and video</dt><dd>The controls are Play and pause, a seek bar, Back 10 seconds, On 10 seconds, speed and Repeat. Speed goes from 0.1x to 3x. Audio shows its cover art and tags. A sound file keeps playing with the screen off. Pause and stop show in the notification. Close the file to stop it. A sleep timer stops the sound after 15, 30, 45 or 60 minutes, or at the end of the file. A video can have Subtitles. Pure Peek looks for an SRT or VTT file next to the video. You can also pick a subtitle file. Gestures on video: hold for 2x speed, double tap the sides to skip 10 seconds, and swipe up or down for brightness and volume. You can turn gestures off in Settings, Books, sound and Read aloud. With Pro, More on a video has Save this frame. It saves the whole frame as a PNG.</dd>
       <dt>Fonts</dt><dd>Pure Peek shows a sample at every size. A box lets you try your own words.</dd>
     </dl>
 
@@ -192,7 +203,10 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
       <li>Compare two files line by line.</li>
       <li>Make privacy copies. Pure Peek removes the place, camera, author, dates and other details about you. You can do one file or many at once.</li>
       <li>Sort a table. See column totals and averages.</li>
-      <li>Make a PDF smaller, to a size you pick. Shrink photos for email.</li>
+      <li>Make a PDF smaller, to a size you pick. Shrink photos for email. You can aim for a file size, such as 200 KB, 500 KB, 1 MB or 2 MB, or type your own. Pure Peek tells you if it cannot reach the size.</li>
+      <li>Edit photos: crop, rotate and flip, straighten, fix perspective, adjust, add text, draw and hide parts. Pure Peek saves a new copy without the place, camera or dates. The photo that you opened does not change.</li>
+      <li>Collages: put two to nine photos in one picture. Pick the layout, spacing, shape and background.</li>
+      <li>Save a frame of a video as a picture. Save the clip or the still of a motion photo.</li>
       <li>Lock a copy of a PDF with a password. Or make a copy without a password.</li>
       <li>Find and black out words, phone numbers, IBANs and email addresses.</li>
       <li>Convert and resize photos: Change HEIC, AVIF, WebP, PNG and JPG photos to JPG, PNG or WebP.</li>
@@ -209,11 +223,12 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
     <dl>
       <dt>Look</dt><dd>The options are Follow the phone, Default Light, Default Dark and Black. Follow the phone uses Default Light by day. It uses Default Dark at night.</dd>
       <dt>Text and tables</dt><dd>Set the text size. Turn wrap long lines and line numbers on or off. Set whether the first row of a table holds the column names.</dd>
-      <dt>Books, sound and Read aloud</dt><dd>Set the book text size. Set Turn pages in books and Night pages. Set Play again from the start for video and audio. Set the speed and voice of Read aloud (Pro).</dd>
+      <dt>Photos</dt><dd>Four switches: Keep zoom and place when stepping, Always show sharp pixels, Volume keys step through photos and A tap keeps the slideshow going. Each one is off until you turn it on.</dd>
+      <dt>Books, sound and Read aloud</dt><dd>Set the book text size. Set Turn pages in books and Night pages. Set Play again from the start for video and audio. Turn Gestures on video on or off. Set the speed and voice of Read aloud (Pro).</dd>
       <dt>Opening files</dt><dd>Check which app opens PDFs now. Make Pure Peek the app for PDFs. Show folders as a grid or a list. Sort folders newest first or by name. Remember recent files: If you turn this off, Pure Peek forgets the list at once.</dd>
       <dt>Signatures</dt><dd>Draw a new signature. See or delete the signatures that you keep. To sign with them, you need Pro.</dd>
       <dt>Widget</dt><dd>This row opens a page. The page shows the widgets and how to add them: Open files, Open a folder and Photos. Each one opens in one tap from the home screen.</dd>
-      <dt>Privacy</dt><dd>This page shows the promises. It lists every permission that Pure Peek has and why. It shows what happens to your files. It also has the privacy policy. The permissions are Google Play billing for Pro. The foreground service and media playback let Read aloud (Pro) keep reading with the screen off.</dd>
+      <dt>Privacy</dt><dd>This page shows the promises. It lists every permission that Pure Peek has and why. It shows what happens to your files. It also has the privacy policy. The permissions are Google Play billing for Pro. The foreground service and media playback let Read aloud (Pro) keep reading, and sound files keep playing, with the screen off. The page also has Block screenshots and the recents preview. When it is on, Pure Peek stays out of screenshots, screen recordings and the recent apps list.</dd>
       <dt>Pro</dt><dd>See what Pro adds. Buy it once. Or tap Restore purchase.</dd>
       <dt>Help and feedback</dt><dd>This row has how to open files, this guide, the report page, the privacy policy and the credits.</dd>
       <dt>Support the developer</dt><dd>If Pure Peek helps you, you can support it. Insider is an optional subscription. The price is 0.99 a month through Google Play. Or buy Insider Lifetime: one payment of 49.99, with no subscription. It unlocks Insider and Pro for good. The money pays for bug fixes and new file formats. Insiders get new features first. We read their requests first. Insiders also get an Insider mark in About. After you subscribe, the row says thank you. It opens Google Play. You can cancel there at any time.</dd>
@@ -271,6 +286,36 @@ page("cookbook.html", "Cookbook", "Short Pure Peek recipes. Open PDFs by default
     <h2>Listen to a document (Pro)</h2>
     <ol><li>Open a text, Markdown, Word file, book or PDF.</li><li>Tap More, then tap Read aloud. Read aloud keeps working with the screen off.</li></ol>
 
+    <h2>Edit a photo (Pro)</h2>
+    <ol><li>Open the photo. Tap More, then Edit photo. Or tap Edit a photo under Pro tools on the home screen.</li><li>Pick a tool: Crop, Rotate and flip, Straighten, Perspective, Adjust, Text, Draw or Hide.</li><li>Tap Save. Pure Peek makes a new copy without the place, camera or dates. The photo that you opened does not change.</li></ol>
+
+    <h2>Hide a face or a number in a photo (Pro)</h2>
+    <ol><li>Open the photo. Tap More, then Edit photo, then Hide.</li><li>Drag over what to hide. Choose Pixelate, Blur or Black out.</li><li>Use Black out for anything private. Pixelate and Blur can sometimes be reversed. Tap Save.</li></ol>
+
+    <h2>Make a collage (Pro)</h2>
+    <ol><li>On the home screen, tap Collage under Pro tools.</li><li>Pick two to nine photos.</li><li>Choose the Layout, Spacing, Shape and Background. Tap Save. The photos that you picked do not change.</li></ol>
+
+    <h2>Shrink photos to a file size (Pro)</h2>
+    <ol><li>Open a photo. Tap More, then Shrink for email. Or tap Shrink photos for email on the home screen.</li><li>Under Or aim for a file size, tap 200 KB, 500 KB, 1 MB or 2 MB. Or type a size and pick KB or MB.</li><li>Tap Shrink. If Pure Peek cannot get under the size, it says how small the photo can be.</li></ol>
+
+    <h2>Play photos as a slideshow</h2>
+    <ol><li>Open a folder, or pick two photos or more. Open one photo.</li><li>Tap More, then Slideshow.</li><li>Pick the seconds on each photo. Tap Start. A tap or Back stops it.</li></ol>
+
+    <h2>Compare two photos at the same zoom</h2>
+    <ol><li>Open Settings, then Photos. Turn on Keep zoom and place when stepping.</li><li>Open a photo from a folder. Zoom in. Step to the next photo. It opens at the same spot.</li></ol>
+
+    <h2>Add subtitles to a video</h2>
+    <ol><li>Open the video. Tap the Subtitles key.</li><li>Pick a subtitle file that Pure Peek found next to the video. Or tap Pick a subtitle file.</li><li>Pure Peek reads SRT and VTT files.</li></ol>
+
+    <h2>Stop a sound after a while</h2>
+    <ol><li>Open the sound file. Tap Sleep timer.</li><li>Pick 15, 30, 45 or 60 minutes. Or pick At the end of this file.</li></ol>
+
+    <h2>Save a frame of a video (Pro)</h2>
+    <ol><li>Pause the video where you want.</li><li>Tap More, then Save this frame. Pure Peek saves the whole frame as a PNG.</li></ol>
+
+    <h2>Keep Pure Peek out of screenshots</h2>
+    <ol><li>Open Settings, then Privacy.</li><li>Under Screen, turn on Block screenshots and the recents preview.</li></ol>
+
     <h2>Support Pure Peek monthly</h2>
     <ol><li>Go to Settings. Then tap Support the developer.</li><li>Tap Insider. Google Play shows the price and how to cancel.</li></ol>
     <p>You can pay once instead. Tap Insider Lifetime. It costs 49.99 one time. It is not a subscription. It unlocks Insider and Pro for good.</p>
@@ -303,6 +348,34 @@ page("runbook.html", "Runbook", "Use this page when Pure Peek goes wrong. It cov
 
     <h2>A photo shows no place</h2>
     <p>Android hides the place from apps that do not have the media location permission. Pure Peek does not ask for this permission. About this file shows when this happened.</p>
+
+    <h2>A camera raw file shows a small picture</h2>
+    <p>Pure Peek shows the preview picture that the camera saved in the raw file. It does not draw the raw sensor data. The sheet says so. About this file shows the sensor size and the size of the picture in the file.</p>
+
+    <h2>A picture says it is very large</h2>
+    <p>Pure Peek shows a very large picture at reduced detail, so the phone stays smooth. The note says the size in megapixels. A copy of a photo over the limit also comes out smaller. The sheet tells you the size of the copy.</p>
+
+    <h2>A video has no subtitles</h2>
+    <p>Pure Peek reads SRT and VTT files. It looks for one next to the video.</p>
+    <ol><li>Tap the Subtitles key. If it says that no subtitle file was found, tap Pick a subtitle file.</li><li>If it says that it could not read the subtitles, the file is another kind. Get an SRT or VTT file.</li></ol>
+
+    <h2>A sound stops when I leave the app</h2>
+    <p>A sound file keeps playing with the screen off. Pause and stop show in the notification. Close the file to stop it. A sleep timer stops it too.</p>
+    <ol><li>Check Sleep timer. If a timer is on, it says when the sound stops. Tap it, then Turn the timer off.</li></ol>
+
+    <h2>A photo opens with a warning about the security update</h2>
+    <p>This phone has no security update from September 2023 or later. A WebP picture from another app can attack the WebP reader of the phone.</p>
+    <ol><li>Tap Open anyway only if you trust where the picture came from.</li></ol>
+
+    <h2>The editor could not save the photo</h2>
+    <p>Pure Peek could not write the copy. The file that you chose was not deleted, but it may be cut short.</p>
+    <ol><li>Try saving again, or pick another place.</li><li>If you leave the editor, it asks Leave without saving? Your edits are lost. The photo that you opened does not change.</li></ol>
+
+    <h2>The editor says the HDR layer is gone</h2>
+    <p>A photo can have an HDR layer. Crop, rotate, flip and hide keep it. Straighten, perspective, adjust, text and draw remove it. Then the photo shows in normal range.</p>
+
+    <h2>A collage leaves a photo out</h2>
+    <p>A collage holds two to nine photos. If you pick more than nine, Pure Peek uses the first nine. If it cannot read a photo, it leaves that photo out and says so.</p>
 
     <h2>Read aloud stops</h2>
     <p>Read aloud uses the voice engine of the phone. A PDF needs Android 15 or newer for its page text.</p>
@@ -338,10 +411,16 @@ page("faq.html", "Questions", "Answers to common questions about Pure Peek, and 
     <p>No. The phone draws Mermaid diagrams in Markdown files. Nothing loads from outside. Mermaid is MIT licensed.</p>
 
     <h2>Can it edit files?</h2>
-    <p>No. Pure Peek only shows files. It does not change or save them again. The Pro tools, such as signing, make a new copy. They do not change the original.</p>
+    <p>Pure Peek does not change the file that you open. Pro tools make a new copy. They include signing, privacy copies and the photo editor. The photo editor can crop, straighten, adjust, add text, draw and hide parts. It saves a new picture. A PDF editor turns, moves and removes pages.</p>
+
+    <h2>Can it play my sound files in the background?</h2>
+    <p>Yes. A sound file keeps playing with the screen off. Pause and stop show in the notification. Close the file to stop it. You can also set a sleep timer.</p>
+
+    <h2>Can it open camera raw files, JPEG XL and QOI?</h2>
+    <p>Yes. Pure Peek opens JPEG XL, QOI, animated PNG and camera raw files. A camera raw file shows the preview picture that the camera saved in it.</p>
 
     <h2>What is free and what is Pro?</h2>
-    <p>You can open and view every file type for free. You do not need Pro for this. The tools need Pro. They include signing PDFs and photos, sorting a table and its column stats, black out, privacy copies and more. See <a href="guide.html#pro">What Pro adds</a>.</p>
+    <p>You can open and view every file type for free. You do not need Pro for this. The tools need Pro. They include signing PDFs and photos, sorting a table and its column stats, black out, privacy copies, the photo editor, collages and more. See <a href="guide.html#pro">What Pro adds</a>.</p>
 
     <h2>What is Insider?</h2>
     <p>Insider is an optional subscription. It costs 0.99 USD or EUR a month. It is for users who want to help more. The money pays for bug fixes and new file formats. Insiders get new features before every other user. Each feature opens to every user on a set date. We read their bug reports and ideas first.</p>
