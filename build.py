@@ -71,6 +71,8 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p class="kicker">User guide</p>
     <h1>Pure Peek</h1>
     <p class="lede">Open any file and see it properly. Photos show at full quality. PDF files, CSV tables and Excel tables open too. Code, logs, Markdown, Word, web pages, books, comics, zip, 7z, RAR and more also open. Pure Peek is free. It has no ads. It has no internet permission. You never need Pro to open, view or read a file of any type. The tools are Pro.</p>
+    <p><strong>New in 1.47:</strong> Fixed a rare crash when you left the app while a sheet was closing.</p>
+    <p><strong>New in 1.46:</strong> Every row in Settings now shows its icon.</p>
     <p><strong>New in 1.44:</strong> Pure Peek opens JPEG XL, QOI, animated PNG and camera raw photos. A camera raw file shows the preview picture that the camera saved in it. Photos have a slideshow, a zoom that stays, sharp pixels and motion photos. They also show QR codes, photo spheres and all hidden details. Video has speed, gestures and subtitles. Sound files play with the screen off. Pro adds a photo editor, collages and shrink to a file size.</p>
     <p><strong>New in 1.43:</strong> Every warning and choice opens in a drawer at the bottom of the screen. Version 1.45 has fixes and no new feature.</p>
     <p><strong>New in 1.42:</strong> Nothing shows through the buttons at the bottom of the screen. Icons stay readable in dark mode on every phone.</p>
