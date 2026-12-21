@@ -10,7 +10,8 @@ PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.purepeek&amp;
 NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("faq.html", "Questions"), ("report.html", "Report a bug")]
 
 
-def page(name, title, desc, body):
+def page(name, title, desc, body, full_title=None):
+    full_title = full_title or f"{title} · Pure Peek user guide"
     feet = [("index.html", "User guide", "index.html"), ("report.html", "Report a bug", "report.html"), ("changelog.html", "What's new", "changelog.html"),
             ("whitepaper.html", "Whitepaper", "whitepaper.html"), ("mac.html", "Pure Peek for Mac", "mac.html"),
             ("privacy.html", "Privacy", "privacy.html"), ("terms.html", "Terms", "terms.html")]
@@ -24,11 +25,11 @@ def page(name, title, desc, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · Pure Peek user guide</title>
+<title>{full_title}</title>
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="{title} · Pure Peek user guide">
+<meta property="og:title" content="{full_title}">
 <meta property="og:description" content="{desc}">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/JetBrainsMono-Bold.woff2" as="font" type="font/woff2" crossorigin>
@@ -67,10 +68,24 @@ def page(name, title, desc, body):
     print(name)
 
 
-page("index.html", "Home", "The user guide for Pure Peek, the offline file viewer for Android.", f"""
+page("index.html", "Home", "Pure Peek is an offline file viewer for Android 10 and up. It opens PDF, photos, CSV, Excel, books, code and archives. No internet permission, no ads.", f"""
     <p class="kicker">User guide</p>
     <h1>Pure Peek</h1>
+    <p class="lede">Pure Peek is an offline file viewer for Android 10 and up. It is for anyone who opens PDF files, photos, CSV and Excel tables, code, books or archives and wants to see them at once. Viewing is free. Pro is one optional payment for tools such as signing, merging and blacking out, and Insider is an optional paid plan. Pure Peek has no ads, no account, no internet permission and no storage permission. Your original file is never changed. <a href="{PLAY}">Get it on Google Play</a>.</p>
     <p class="lede">Open any file and see it properly. Photos show at full quality. PDF files, CSV tables and Excel tables open too. Code, logs, Markdown, Word, web pages, books, comics, zip, 7z, RAR and more also open. Pure Peek is free. It has no ads. It has no internet permission. You never need Pro to open, view or read a file of any type. The tools are Pro.</p>
+    <p>The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes. <a href="changelog.html">What's new</a> lists every version.</p>
+    <div class="shots">
+      <figure><img src="img/photo.webp" srcset="img/photo-270.webp 270w, img/photo.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="Pure Peek shows a photo of Lake Bled." width="540" height="1200" fetchpriority="high"><figcaption>A photo</figcaption></figure>
+      <figure><img src="img/table.webp" srcset="img/table-270.webp 270w, img/table.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="Pure Peek shows a CSV of expenses as a table. The header row and the row numbers stay pinned." width="540" height="1200" loading="lazy"><figcaption>A CSV as a table</figcaption></figure>
+      <figure><img src="img/pdf.webp" srcset="img/pdf-270.webp 270w, img/pdf.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="A trip plan PDF. It has a photo and a route table." width="540" height="1200" loading="lazy"><figcaption>A PDF</figcaption></figure>
+      <figure><img src="img/details.webp" srcset="img/details-270.webp 270w, img/details.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="The details sheet of a photo. It shows pixels, colour, camera and exposure." width="540" height="1200" loading="lazy"><figcaption>About this file</figcaption></figure>
+    </div>
+    <div class="cta">
+      <a class="btn main" href="guide.html">Read the guide</a>
+      <a class="btn tonal" href="report.html">Report a bug or ask for a feature</a>
+    </div>
+    <h2>Recent changes</h2>
+    <p>The full list is on <a href="changelog.html">What's new</a>.</p>
     <p><strong>New in 1.47:</strong> Fixed a rare crash when you left the app while a sheet was closing.</p>
     <p><strong>New in 1.46:</strong> Every row in Settings now shows its icon.</p>
     <p><strong>New in 1.44:</strong> Pure Peek opens JPEG XL, QOI, animated PNG and camera raw photos. A camera raw file shows the preview picture that the camera saved in it. Photos have a slideshow, a zoom that stays, sharp pixels and motion photos. They also show QR codes, photo spheres and all hidden details. Video has speed, gestures and subtitles. Sound files play with the screen off. Pro adds a photo editor, collages and shrink to a file size.</p>
@@ -92,17 +107,7 @@ page("index.html", "Home", "The user guide for Pure Peek, the offline file viewe
     <p>A pending Pro payment unlocks Pro when it clears. Back and the page title share one row. Text size and speed no longer open popups.</p>
     <p><strong>Since 1.12:</strong> Pure Peek has 12 more languages. Text in Greek, Cyrillic and Vietnamese uses the fonts of the app. Updates arrive inside the app. Settings and Recent keep your place. Big files are lighter.</p>
     <p>Insider is an optional monthly way to support the app. Since 1.5.16: EPUB and FB2 books, CBZ, CBR and CB7 comics, Word files with their formatting, and 7z, RAR and locked zips are free to open. The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
-    <div class="shots">
-      <figure><img src="img/photo.webp" srcset="img/photo-270.webp 270w, img/photo.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="Pure Peek shows a photo of Lake Bled." width="540" height="1200" fetchpriority="high"><figcaption>A photo</figcaption></figure>
-      <figure><img src="img/table.webp" srcset="img/table-270.webp 270w, img/table.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="Pure Peek shows a CSV of expenses as a table. The header row and the row numbers stay pinned." width="540" height="1200" loading="lazy"><figcaption>A CSV as a table</figcaption></figure>
-      <figure><img src="img/pdf.webp" srcset="img/pdf-270.webp 270w, img/pdf.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="A trip plan PDF. It has a photo and a route table." width="540" height="1200" loading="lazy"><figcaption>A PDF</figcaption></figure>
-      <figure><img src="img/details.webp" srcset="img/details-270.webp 270w, img/details.webp 540w" sizes="(max-width: 860px) 45vw, 260px" alt="The details sheet of a photo. It shows pixels, colour, camera and exposure." width="540" height="1200" loading="lazy"><figcaption>About this file</figcaption></figure>
-    </div>
-    <div class="cta">
-      <a class="btn main" href="guide.html">Read the guide</a>
-      <a class="btn tonal" href="report.html">Report a bug or ask for a feature</a>
-    </div>
-""")
+""", full_title="Pure Peek: offline file viewer for Android (PDF, CSV, photos, archives)")
 page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers opening files, photos, PDF, tables, text and code, web pages, zip and tar, audio, video, fonts and settings.", """
     <p class="kicker">Guide</p>
     <h1>How Pure Peek works</h1>
@@ -491,3 +496,6 @@ page("terms.html", "Terms and conditions", "The terms for using the Pure Peek fi
 page("changelog.html", "What's new", "Every version of Pure Peek for Android, newest first, with what each one added or fixed.", body("changelog"))
 page("whitepaper.html", "How Pure Peek is built and tested", "Why Pure Peek is built with no internet and no storage permission, what it does better than the usual file viewer, and how it was tested.", body("whitepaper"))
 page("mac.html", "Pure Peek for Mac", "Pure Peek for Mac: open any file and see it properly. One price of 2.49 euros, every tool included. No internet.", body("mac"))
+
+import subprocess, sys
+subprocess.run([sys.executable, str(Path(__file__).parent / "seo.py")], check=True)  # search head and sitemap
