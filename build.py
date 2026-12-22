@@ -86,6 +86,7 @@ page("index.html", "Home", "Pure Peek is an offline file viewer for Android 10 a
     </div>
     <h2>Recent changes</h2>
     <p>The full list is on <a href="changelog.html">What's new</a>.</p>
+    <p><strong>New in 1.48:</strong> Text files and photo details with a very long line no longer freeze the app. Such a text file shows without wrapping.</p>
     <p><strong>New in 1.47:</strong> Fixed a rare crash when you left the app while a sheet was closing.</p>
     <p><strong>New in 1.46:</strong> Every row in Settings now shows its icon.</p>
     <p><strong>New in 1.44:</strong> Pure Peek opens JPEG XL, QOI, animated PNG and camera raw photos. A camera raw file shows the preview picture that the camera saved in it. Photos have a slideshow, a zoom that stays, sharp pixels and motion photos. They also show QR codes, photo spheres and all hidden details. Video has speed, gestures and subtitles. Sound files play with the screen off. Pro adds a photo editor, collages and shrink to a file size.</p>
@@ -139,7 +140,7 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
       <li><strong>Panorama</strong>: a wide photo. The key fits it to the screen or fills the height.</li>
       <li><strong>QR code</strong>: Pure Peek finds QR codes in the photo. A link shows as text. Pure Peek never goes online. Open in browser is your choice.</li>
     </ul>
-    <p>About this file has two more parts. Hidden data lists what a privacy copy of the photo would take out, such as the place, camera, dates, owner and serial numbers. It lists JPEG, PNG and WebP photos only. All details shows every tag that the photo carries, as written in the file.</p>
+    <p>About this file has two more parts. Hidden data lists what a privacy copy of the photo would take out, such as the place, camera, dates, owner and serial numbers. It lists JPEG, PNG and WebP photos only. All details shows every tag that the photo carries, as written in the file. A very long value shows only its start (1.48).</p>
     <p>With more than one file open, More has Slideshow. You pick the seconds on each photo, whether it starts again at the end, and whether the screen stays on. A tap or Back stops it. In Settings, Photos, you can turn on: Keep zoom and place when stepping, Always show sharp pixels, Volume keys step through photos, and A tap keeps the slideshow going. All four are off until you turn them on. Pro saves the clip of a motion photo as MP4, or saves the still only.</p>
     <p><strong>Copy text from pictures (new in 1.24).</strong> Long press a line of text in a photo to select it. Boxes light up over the picture. Then pick Copy, Select all or Done. You can also choose Copy text in picture in More.</p>
     <p>Copy text from pictures is free for everyone. It works on the phone without internet. The Pro tool that reads the text in photos and scans does not change.</p>
@@ -175,7 +176,7 @@ page("guide.html", "Guide", "Use this guide to learn Pure Peek. It covers openin
     <p>An Excel file with several sheets shows a tab for each sheet. More has Copy as CSV for the whole table. It also has a switch for files where the first row is data, not names. Settings sets the default value.</p>
 
     <h2>Text, code and documents</h2>
-    <p>Text, logs and code open with line numbers and wrap. You can turn off both in Settings. JSON has the tabs As saved and Tidy. Markdown has the tabs Formatted and Source. This is new in 1.24: Markdown looks like GitHub. See below.</p>
+    <p>Text, logs and code open with line numbers and wrap. You can turn off both in Settings. A file with a line longer than 30,000 characters always opens without wrap (1.48). JSON has the tabs As saved and Tidy. Markdown has the tabs Formatted and Source. This is new in 1.24: Markdown looks like GitHub. See below.</p>
     <p>Word documents open with their formatting. This includes headings, lists, tables, pictures and footnotes. The text flows like a book. Bigger text and Smaller text are in More. Big files open fast. Pure Peek draws only the lines on screen. A search of a 52 MB log takes a moment.</p>
     <p><strong>Markdown looks like GitHub (new in 1.24).</strong> Code has colour and a language label. Alerts (NOTE, TIP, IMPORTANT, WARNING and CAUTION) stand out. Pure Peek draws tables as real tables. This is new in 1.39. They have grid lines, a header row and cells that wrap. Task boxes, footnotes, front matter, details blocks and kbd keys all show.</p>
     <p>Pure Peek draws Mermaid diagrams in a Markdown file as pictures on the phone. These include flowcharts, sequence diagrams, pie charts and more. Nothing loads from outside. Mermaid is MIT licensed.</p>
