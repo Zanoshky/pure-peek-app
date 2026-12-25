@@ -144,7 +144,7 @@
     <caption class="vh">The unit tests by area. It shows how many there are and what they check.</caption>
     <thead><tr><th scope="col">Area</th><th scope="col" class="n">Tests</th><th scope="col">What they check</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Permissions</th><td class="n">4</td><td>The built app holds only Google Play billing. It also holds the two permissions that let Read aloud and sound files go on with the screen off. Backup is off. Files leave the app only through a grant to one file.</td></tr>
+      <tr><th scope="row">Permissions</th><td class="n">4</td><td>The built app holds only Google Play billing. It also holds the two permissions that let Read aloud and sound files go on with the screen off, and the one that keeps the phone awake while a sound or a video plays. Backup is off. Files leave the app only through a grant to one file.</td></tr>
       <tr><th scope="row">Privacy copies</th><td class="n">18</td><td>JPEG, PNG, WebP, HEIC, MP3, FLAC, Office, PDF and zip copies lose what they must lose. They keep the picture or sound. Pure Peek zeroes the GPS track of a video where it is. A photo that Android 11 already touched still cleans.</td></tr>
       <tr><th scope="row">Opening files</th><td class="n">14</td><td>The tests check CSV with quoted commas and line breaks, and the separator guess. They check Excel columns and dates. They check JSON tidied with every number kept exactly. They check file kinds told by name, type and bytes.</td></tr>
       <tr><th scope="row">PDF pages and black out</th><td class="n">10</td><td>The tests check turn, reorder, take out, merge and photos to pages. A blacked out page keeps nothing of the old page. A flattened page has no text left.</td></tr>
